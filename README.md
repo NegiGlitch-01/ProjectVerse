@@ -133,7 +133,7 @@ ProjectVerse will continue to grow as I build and add more projects.
 
 ## 👨‍💻 Developer
 
-**Karan Singh Negi**
+**Karan Singh Negi 👽🤷‍♂️**
 
 🎓 Computer Science & Engineering Student  
 🤖 Aspiring AI & Machine Learning Developer  
